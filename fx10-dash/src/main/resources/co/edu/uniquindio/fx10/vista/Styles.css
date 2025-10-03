@@ -1,0 +1,104 @@
+/*Css VistaPrincipal*/
+.rootPane{
+    -fx-background-color: #2c3e50;
+
+}
+.btnLimpiar{
+ -fx-text-fill: white;
+ -fx-background-color: #95a5a6;
+
+}
+
+.btnAgregarProducto{
+ -fx-text-fill: #ffffff;
+ -fx-background-color: #27ae60;
+}
+
+.btnVerLista{
+    -fx-text-fill: white;
+    -fx-background-color: #27ae60
+}
+.Dashboard{
+ -fx-text-fill: #ffffff;
+}
+
+.AnchorPane{
+
+}
+
+/*Css FormularioProducto*/
+.fondoFormulario{
+    -fx-background-color: #ecf0f1;
+}
+
+.createNewProduct{
+    -fx-text-fill: #0b0a0a;
+}
+
+.Formulario{
+    -fx-background-color: white; -fx-background-radius: 10; -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.1), 10, 0, 0, 2);
+}
+.CodeFormulario{
+    -fx-text-fill: #2c3e50; -fx-font-size: 14px; -fx-font-weight: bold;
+}
+
+
+.TextoCodeCampo{
+    -fx-font-size: 14px; -fx-padding: 8;
+}
+.NameFormulario{
+    -fx-text-fill: #2c3e50; -fx-font-size: 14px; -fx-font-weight: bold;
+}
+.TextoNameCampo{
+    -fx-font-size: 14px; -fx-padding: 8;
+}
+.DescripcionFormulario{
+    -fx-text-fill: #2c3e50; -fx-font-size: 14px; -fx-font-weight: bold;
+}
+.TextoDescripcionCampo{
+    -fx-font-size: 14px; -fx-padding: 8;
+}
+.PrecioFormulario {
+    -fx-text-fill: #2c3e50; -fx-font-size: 14px; -fx-font-weight: bold;
+}
+.TextoPrecioCampo{
+    -fx-font-size: 14px; -fx-padding: 8;
+}
+.StockFormulario{
+    -fx-text-fill: #2c3e50; -fx-font-size: 14px; -fx-font-weight: bold;
+}
+.TextoStockCampo{
+    -fx-font-size: 14px; -fx-padding: 8;
+}
+.Cancelar{
+    -fx-background-color: #95a5a6; -fx-text-fill: white; -fx-font-size: 14px; -fx-padding: 10 25; -fx-cursor: hand; -fx-background-radius: 5;
+}
+.Guardar{
+    -fx-background-color: #27ae60; -fx-text-fill: white; -fx-font-size: 14px; -fx-padding: 10 25; -fx-cursor: hand; -fx-background-radius: 5;
+}
+
+/*Css Dashboard*/
+.contenedorPrincipal{
+    -fx-background-color: #f5f5f5
+
+}
+.labelListaProductos{
+    -fx-text-fill: #2c3e50; -fx-font-size: 16px; -fx-font-weight: bold;
+}
+.btnRemoveProduct{
+    -fx-background-color: #e74c3c; -fx-text-fill: white; -fx-font-size: 13px; -fx-padding: 8 16; -fx-cursor: hand; -fx-background-radius: 5;
+}
+.TablaProductos{
+    -fx-background-color: white; -fx-background-radius: 10; -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.1), 10, 0, 0, 2);
+}
+
+
+
+
+
+
+
+
+
+
+

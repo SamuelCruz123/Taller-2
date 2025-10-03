@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.ColumnConstraints?>
+<?import javafx.scene.layout.GridPane?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.RowConstraints?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<VBox spacing="20" styleClass="fondoFormulario" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="co.edu.uniquindio.fx10.controlador.FormularioProductoController">
+    
+    <padding>
+        <Insets bottom="30" left="30" right="30" top="30" />
+    </padding>
+
+    <!-- Encabezado -->
+    <Label prefHeight="40.0" prefWidth="288.0" styleClass="createNewProduct" text="Create New Product">
+        <font>
+            <Font name="System Bold" size="28" />
+        </font>
+    </Label>
+
+    <!-- Formulario -->
+    <VBox spacing="15" styleClass="Formulario">
+        <padding>
+            <Insets bottom="30" left="30" right="30" top="30" />
+        </padding>
+
+        <GridPane hgap="15" vgap="20">
+            <!-- Código -->
+            <Label styleClass="CodeFormulario" text="Code" GridPane.columnIndex="0" GridPane.rowIndex="0" />
+            <TextField fx:id="txtCodigo" promptText="Enter the product code" styleClass="TextoCodeCampo" GridPane.columnIndex="1" GridPane.rowIndex="0" />
+
+            <!-- Nombre -->
+            <Label styleClass="NameFormulario" text="Name" GridPane.columnIndex="0" GridPane.rowIndex="1" />
+            <TextField fx:id="txtNombre" promptText="Enter the product name" styleClass="TextoNameCampo" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+
+            <!-- Descripción -->
+            <Label styleClass="DescripcionFormulario" text="Description" GridPane.columnIndex="0" GridPane.rowIndex="2" />
+            <TextField fx:id="txtDescripcion" promptText="Enter the product description" styleClass="TextoDescripcionCampo" GridPane.columnIndex="1" GridPane.rowIndex="2" />
+
+            <!-- Precio -->
+            <Label styleClass="PrecioFormulario" text="Price" GridPane.columnIndex="0" GridPane.rowIndex="3" />
+            <TextField fx:id="txtPrecio" promptText="Enter the price" styleClass="TextoPrecioCampo" GridPane.columnIndex="1" GridPane.rowIndex="3" />
+
+            <!-- Stock -->
+            <Label styleClass="StockFormulario" text="Stock:" GridPane.columnIndex="0" GridPane.rowIndex="4" />
+            <TextField fx:id="txtStock" promptText="Enter the quantity in Stock" styleClass="TextoStockCampo" GridPane.columnIndex="1" GridPane.rowIndex="4" />
+
+            <columnConstraints>
+                <ColumnConstraints minWidth="120" prefWidth="120" />
+                <ColumnConstraints hgrow="ALWAYS" minWidth="300" />
+            </columnConstraints>
+         <rowConstraints>
+            <RowConstraints />
+            <RowConstraints />
+            <RowConstraints />
+            <RowConstraints />
+            <RowConstraints />
+         </rowConstraints>
+        </GridPane>
+
+        <!-- Botones -->
+        <HBox alignment="CENTER_RIGHT" spacing="15">
+            <VBox.margin>
+                <Insets top="20" />
+            </VBox.margin>
+            <Button fx:id="btnCancelar" onAction="#onCancelar" styleClass="Cancelar" text="Cancel" />
+            <Button fx:id="btnGuardar" onAction="#onGuardarProducto" styleClass="Guardar" text="Save Product">
+                <font>
+                    <Font name="System Bold" size="14" />
+                </font>
+            </Button>
+        </HBox>
+    </VBox>
+
+</VBox>
